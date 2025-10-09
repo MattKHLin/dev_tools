@@ -1,5 +1,5 @@
 #!/bin/bash
-# check_commit_sync.sh
+# check_branch_by_tag.sh
 # 檢查每個資料夾的 local branch commit 是否跟 folder 名稱的遠端 tag commit 一樣
 
 # 檢查是否提供 branch 名稱 和 version 

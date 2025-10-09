@@ -1,5 +1,5 @@
 #!/bin/bash
-# checkout_branch.sh
+# checkout_to_release_branch.sh
 # 將每個資料夾的本地 branch 切到 release branch
 
 # if [ "$#" -ne 1 ]; then

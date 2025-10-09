@@ -1,6 +1,6 @@
 #!/bin/bash
-# 用法: ./make_dev.sh <branch_name>
-# 例如: ./make_dev.sh amba.s6l
+# 用法: ./merge_release_branch.sh <branch_name>
+# 例如: ./merge_release_branch.sh amba.s6l
 
 if [ -z "$1" ]; then
   echo "❌ 請輸入 branch 名稱"

@@ -1,6 +1,6 @@
 #!/bin/bash
-# 用法: ./make_dev.sh <branch_name> <version>
-# 例如: ./make_dev.sh amba.s6l 29
+# 用法: ./make_dev_by_tag.sh <branch_name> <version>
+# 例如: ./make_dev_by_tag.sh amba.s6l 29
 
 # 檢查是否提供 branch 名稱 和 version 
 if [ -z "$1" ] || [ -z "$2" ]; then
