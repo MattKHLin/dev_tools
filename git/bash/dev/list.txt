@@ -1,0 +1,30 @@
+script file 的用法
+
+1.  在dev 的tip 開始工作
+
+maek_dev.sh       開新的branch 開始工作
+check_branch2.sh  檢查工作的branch 是不是和remote 同步
+check_branch_before_push.sh  在push 之前先檢查是不是和remote 只差一個commit
+
+
+2. hotfix 的工作流程
+make_dev_by_tag.sh         依照tag 來建工作的branch
+check_branch_by_tag.sh     檢查工作的branch 是不是和remote 同步
+
+
+
+3. others
+
+show_config_version.sh   顯示每各平台的 config version
+show_diff.sh             顯示修改的差異
+show_latest_commit.sh  
+check_uncommit.sh
+check_branch.sh
+
+
+
+
+
+
+
+
